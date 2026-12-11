@@ -1,0 +1,401 @@
+{
+  "cases": [
+    {
+      "name": "A week before the exam",
+      "arabic": "أسبوع قبل الامتحان",
+      "note": "Three subjects, 3 hours a day for 7 days. Chemistry and physics have deadlines, so they are placed first each day.",
+      "request": {
+        "days": 7,
+        "hours_per_day": 3,
+        "subjects": [
+          {
+            "name": "physics",
+            "weight": 3,
+            "target": 10,
+            "deadline": 5
+          },
+          {
+            "name": "maths",
+            "weight": 2,
+            "target": 8,
+            "deadline": 0
+          },
+          {
+            "name": "chemistry",
+            "weight": 1,
+            "target": 3,
+            "deadline": 2
+          }
+        ]
+      },
+      "plan": {
+        "slots": [
+          {
+            "day": 1,
+            "subject": "chemistry",
+            "hours": 3
+          },
+          {
+            "day": 2,
+            "subject": "physics",
+            "hours": 3
+          },
+          {
+            "day": 3,
+            "subject": "physics",
+            "hours": 3
+          },
+          {
+            "day": 4,
+            "subject": "physics",
+            "hours": 3
+          },
+          {
+            "day": 5,
+            "subject": "physics",
+            "hours": 1
+          },
+          {
+            "day": 5,
+            "subject": "maths",
+            "hours": 2
+          },
+          {
+            "day": 6,
+            "subject": "maths",
+            "hours": 3
+          },
+          {
+            "day": 7,
+            "subject": "maths",
+            "hours": 3
+          }
+        ],
+        "totals": [
+          {
+            "name": "physics",
+            "target": 10,
+            "planned": 10,
+            "shortfall": 0,
+            "deadline": 5
+          },
+          {
+            "name": "maths",
+            "target": 8,
+            "planned": 8,
+            "shortfall": 0,
+            "deadline": 0
+          },
+          {
+            "name": "chemistry",
+            "target": 3,
+            "planned": 3,
+            "shortfall": 0,
+            "deadline": 2
+          }
+        ],
+        "capacity": 21,
+        "planned": 21,
+        "idle": 0,
+        "shortfall": 0,
+        "days": 7,
+        "hours_per_day": 3
+      }
+    },
+    {
+      "name": "Too little time",
+      "arabic": "وقت غير كاف",
+      "note": "The same subjects with only 3 days. The planner cannot invent hours: it fills the 9 available and reports the 12 hours short.",
+      "request": {
+        "days": 3,
+        "hours_per_day": 3,
+        "subjects": [
+          {
+            "name": "physics",
+            "weight": 3,
+            "target": 10,
+            "deadline": 3
+          },
+          {
+            "name": "maths",
+            "weight": 2,
+            "target": 8,
+            "deadline": 0
+          },
+          {
+            "name": "chemistry",
+            "weight": 1,
+            "target": 3,
+            "deadline": 2
+          }
+        ]
+      },
+      "plan": {
+        "slots": [
+          {
+            "day": 1,
+            "subject": "chemistry",
+            "hours": 1.5
+          },
+          {
+            "day": 1,
+            "subject": "physics",
+            "hours": 1.5
+          },
+          {
+            "day": 2,
+            "subject": "physics",
+            "hours": 3
+          },
+          {
+            "day": 3,
+            "subject": "maths",
+            "hours": 3
+          }
+        ],
+        "totals": [
+          {
+            "name": "physics",
+            "target": 10,
+            "planned": 4.5,
+            "shortfall": 5.5,
+            "deadline": 3
+          },
+          {
+            "name": "maths",
+            "target": 8,
+            "planned": 3,
+            "shortfall": 5,
+            "deadline": 0
+          },
+          {
+            "name": "chemistry",
+            "target": 3,
+            "planned": 1.5,
+            "shortfall": 1.5,
+            "deadline": 2
+          }
+        ],
+        "capacity": 9,
+        "planned": 9,
+        "idle": 0,
+        "shortfall": 12,
+        "days": 3,
+        "hours_per_day": 3
+      }
+    },
+    {
+      "name": "Spare capacity",
+      "arabic": "وقت زائد",
+      "note": "Two weeks for 12 hours of work. Every target is met and the idle time is reported instead of being filled with busywork.",
+      "request": {
+        "days": 14,
+        "hours_per_day": 2,
+        "subjects": [
+          {
+            "name": "physics",
+            "weight": 2,
+            "target": 6,
+            "deadline": 0
+          },
+          {
+            "name": "maths",
+            "weight": 1,
+            "target": 6,
+            "deadline": 0
+          }
+        ]
+      },
+      "plan": {
+        "slots": [
+          {
+            "day": 1,
+            "subject": "physics",
+            "hours": 2
+          },
+          {
+            "day": 2,
+            "subject": "physics",
+            "hours": 2
+          },
+          {
+            "day": 3,
+            "subject": "physics",
+            "hours": 2
+          },
+          {
+            "day": 4,
+            "subject": "maths",
+            "hours": 2
+          },
+          {
+            "day": 5,
+            "subject": "maths",
+            "hours": 2
+          },
+          {
+            "day": 6,
+            "subject": "maths",
+            "hours": 2
+          }
+        ],
+        "totals": [
+          {
+            "name": "physics",
+            "target": 6,
+            "planned": 6,
+            "shortfall": 0,
+            "deadline": 0
+          },
+          {
+            "name": "maths",
+            "target": 6,
+            "planned": 6,
+            "shortfall": 0,
+            "deadline": 0
+          }
+        ],
+        "capacity": 28,
+        "planned": 12,
+        "idle": 16,
+        "shortfall": 0,
+        "days": 14,
+        "hours_per_day": 2
+      }
+    },
+    {
+      "name": "Four subjects, tight deadlines",
+      "arabic": "أربع مواد بمواعيد ضيقة",
+      "note": "Chemistry is due on day 2, so it is front-loaded; Arabic has no deadline and absorbs the remaining hours.",
+      "request": {
+        "days": 10,
+        "hours_per_day": 4,
+        "subjects": [
+          {
+            "name": "chemistry",
+            "weight": 1,
+            "target": 4,
+            "deadline": 2
+          },
+          {
+            "name": "physics",
+            "weight": 3,
+            "target": 14,
+            "deadline": 6
+          },
+          {
+            "name": "maths",
+            "weight": 3,
+            "target": 12,
+            "deadline": 8
+          },
+          {
+            "name": "arabic",
+            "weight": 1,
+            "target": 6,
+            "deadline": 0
+          }
+        ]
+      },
+      "plan": {
+        "slots": [
+          {
+            "day": 1,
+            "subject": "chemistry",
+            "hours": 4
+          },
+          {
+            "day": 2,
+            "subject": "physics",
+            "hours": 4
+          },
+          {
+            "day": 3,
+            "subject": "physics",
+            "hours": 4
+          },
+          {
+            "day": 4,
+            "subject": "physics",
+            "hours": 4
+          },
+          {
+            "day": 5,
+            "subject": "physics",
+            "hours": 2
+          },
+          {
+            "day": 5,
+            "subject": "maths",
+            "hours": 2
+          },
+          {
+            "day": 6,
+            "subject": "maths",
+            "hours": 4
+          },
+          {
+            "day": 7,
+            "subject": "maths",
+            "hours": 4
+          },
+          {
+            "day": 8,
+            "subject": "maths",
+            "hours": 2
+          },
+          {
+            "day": 8,
+            "subject": "arabic",
+            "hours": 2
+          },
+          {
+            "day": 9,
+            "subject": "arabic",
+            "hours": 4
+          }
+        ],
+        "totals": [
+          {
+            "name": "chemistry",
+            "target": 4,
+            "planned": 4,
+            "shortfall": 0,
+            "deadline": 2
+          },
+          {
+            "name": "physics",
+            "target": 14,
+            "planned": 14,
+            "shortfall": 0,
+            "deadline": 6
+          },
+          {
+            "name": "maths",
+            "target": 12,
+            "planned": 12,
+            "shortfall": 0,
+            "deadline": 8
+          },
+          {
+            "name": "arabic",
+            "target": 6,
+            "planned": 6,
+            "shortfall": 0,
+            "deadline": 0
+          }
+        ],
+        "capacity": 40,
+        "planned": 36,
+        "idle": 4,
+        "shortfall": 0,
+        "days": 10,
+        "hours_per_day": 4
+      }
+    }
+  ],
+  "generated_at": "2026-12-11T11:26:22Z",
+  "generated_by": "cmd/gendemo",
+  "project": "Amer Karim Study Session Optimizer",
+  "source": "studyplan.Build (Go)"
+}
