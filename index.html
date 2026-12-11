@@ -56,7 +56,7 @@ function card(c) {
   for (const slot of plan.slots) { (byDay[slot.day] = byDay[slot.day] || []).push(slot); }
   let days = "";
   for (let d = 1; d <= plan.days; d += 1) {
-    const blocks = (byDay[d] || []).map(s => `<div class="block">${s.Subject} ${n(s.Hours, 2)}h</div>`).join("");
+    const blocks = (byDay[d] || []).map(s => `<div class="block">${s.subject} ${n(s.hours, 2)}h</div>`).join("");
     days += `<div class="day"><b>day ${d}</b>${blocks}</div>`;
   }
   const rows = plan.totals.map(t => `<tr>
